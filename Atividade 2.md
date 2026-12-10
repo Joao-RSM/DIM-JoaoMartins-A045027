@@ -6,7 +6,7 @@ Antes de avançar para a prototipagem de alta definição no Figma, foram elabor
 
 ### Mockup A — Onboarding App de Fitness (Mobile)
 
-<img width="2000" height="900" alt="imagem" src="https://github.com/user-attachments/assets/1f0b5325-929c-4ca3-84d7-72e741c5ddab" />
+<img width="2001" height="827" alt="imagem" src="https://github.com/user-attachments/assets/9f4d053b-446b-4995-88a0-cb7344446392" />
 
 **Comentários:**
 * **Fluxo (5 ecrãs):** O processo foi dividido em etapas curtas e sequenciais (*Boas-vindas*, *Autenticação*, *Criação de perfil*, *Objetivos de treino* e *Plano de treino*) com uma barra de progresso no topo (`Passo 1 de 4` a `Passo 4 de 4`) para dar visibilidade constante ao utilizador.
