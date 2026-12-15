@@ -16,4 +16,4 @@ Portfolio de Desenvolvimento de Interfaces Multimédia
 
 **2 - UIs frustrantes** - https://github.com/Joao-RSM/DIM-JoaoMartins-A045027/blob/main/2%20-%20UIs%20frustrantes.md
 
-**Exercício 2 (Protótipos)** -https://github.com/Joao-RSM/DIM-JoaoMartins-A045027/blob/main/Atividade%202.md
+**Exercício 2 (Protótipos)** - https://github.com/Joao-RSM/DIM-JoaoMartins-A045027/blob/main/Atividade%202.md
